@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Console front end: plays the demo session, saves and loads slots on the real disk,
+    writes legacy-version saves to watch migrations, and damages files on purpose to
+    watch checksum detection and backup recovery.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>SaveFiles.Cli</RootNamespace>
+    <AssemblyName>savefiles</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../SaveFiles.Core/SaveFiles.Core.csproj" />
+  </ItemGroup>
+
+</Project>

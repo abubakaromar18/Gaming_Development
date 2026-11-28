@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The save system and a tiny game simulation that produces save data. It depends only on
+    the base class library (System.Text.Json ships in-box), so it builds anywhere the .NET
+    SDK runs, with no NuGet restore.
+  -->
+  <PropertyGroup>
+    <RootNamespace>SaveFiles.Core</RootNamespace>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="SaveFiles.Core.Tests" />
+  </ItemGroup>
+
+</Project>
