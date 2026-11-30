@@ -1,0 +1,19 @@
+# Achievement catalog for the arena demo.
+#
+# id              | points | flags  | title            | description                              | criterion
+first_blood       | 5      | -      | First Blood      | Defeat your first enemy.                 | enemies.defeated >= 1
+slime_slayer      | 10     | -      | Slime Slayer     | Defeat 50 slimes.                        | enemies.defeated.slime >= 50
+bat_swatter       | 10     | -      | Bat Swatter      | Defeat 20 bats.                          | enemies.defeated.bat >= 20
+giant_killer      | 15     | -      | Giant Killer     | Defeat a golem.                          | enemies.defeated.golem >= 1
+centurion         | 25     | -      | Centurion        | Defeat 100 enemies.                      | enemies.defeated >= 100
+combo_5           | 10     | -      | Chain Reaction   | Reach a 5-kill combo.                    | combo.best >= 5
+combo_15          | 25     | hidden | Unstoppable      | Reach a 15-kill combo.                   | combo.best >= 15
+coin_purse        | 5      | -      | Coin Purse       | Collect 100 coins.                       | coins.total >= 100
+treasure_hoard    | 20     | -      | Treasure Hoard   | Collect 500 coins.                       | coins.total >= 500
+level_up          | 5      | -      | Moving On        | Clear your first level.                  | levels.completed >= 1
+veteran           | 20     | -      | Veteran          | Reach the end of level 5.                | level.highest >= 5
+untouchable       | 20     | -      | Untouchable      | Clear a level without taking a hit.      | levels.flawless >= 1
+speed_demon       | 25     | hidden | Speed Demon      | Clear a level in 8 seconds or less.      | level.fastestSeconds <= 8
+persistence       | 5      | -      | Persistence      | Die three times. Keep going.             | deaths >= 3
+monster_hunter    | 30     | -      | Monster Hunter   | Earn all three hunting medals.           | all slime_slayer, bat_swatter, giant_killer
+overachiever      | 50     | -      | Overachiever     | Unlock 10 achievements.                  | achievements.unlocked >= 10

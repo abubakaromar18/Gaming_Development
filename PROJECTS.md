@@ -26,7 +26,7 @@ _Game loops, input, state, and core patterns_
 - [x] 017 | Game Settings System | Python | Starter | Foundations | Graphics/audio/control settings with schema validation, defaults, and persistence → [folder](projects/017-game-settings-system/)
 - [x] 018 | Versioned Save Files | C# (.NET) | Intermediate | Foundations | Save system with schema versions, migrations, checksums, and atomic writes → [folder](projects/018-versioned-save-files/)
 - [x] 019 | Typed Event Bus | TypeScript | Starter | Foundations | Typed pub/sub bus decoupling score, audio, and UI in an arcade game → [folder](projects/019-typed-event-bus/)
-- [ ] 020 | Achievement System | Java | Starter | Foundations | Observer-driven achievements with progress tracking and unlock notifications
+- [x] 020 | Achievement System | Java | Starter | Foundations | Observer-driven achievements with progress tracking and unlock notifications → [folder](projects/020-achievement-system/)
 - [ ] 021 | Time Scaling & Hit-Stop | Lua + LÖVE | Starter | Foundations | Time-scale system with hit-stop, bullet time, and pause-aware timers
 - [ ] 022 | Local High Score Service | Go | Starter | Foundations | Persistent leaderboard with validation, tie-breaking, and a small REST API
 - [ ] 023 | Frogger with Data-Driven Lanes | Python + pygame | Starter | Foundations | Frogger built from data-driven lane spawners and a difficulty curve

@@ -70,3 +70,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 017 | [Game Settings System](projects/017-game-settings-system/) | Python | Starter |
 | 018 | [Versioned Save Files](projects/018-versioned-save-files/) | C# (.NET) | Intermediate |
 | 019 | [Typed Event Bus](projects/019-typed-event-bus/) | TypeScript | Starter |
+| 020 | [Achievement System](projects/020-achievement-system/) | Java | Starter |
