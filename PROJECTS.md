@@ -28,7 +28,7 @@ _Game loops, input, state, and core patterns_
 - [x] 019 | Typed Event Bus | TypeScript | Starter | Foundations | Typed pub/sub bus decoupling score, audio, and UI in an arcade game → [folder](projects/019-typed-event-bus/)
 - [x] 020 | Achievement System | Java | Starter | Foundations | Observer-driven achievements with progress tracking and unlock notifications → [folder](projects/020-achievement-system/)
 - [x] 021 | Time Scaling & Hit-Stop | Lua + LÖVE | Starter | Foundations | Time-scale system with hit-stop, bullet time, and pause-aware timers → [folder](projects/021-time-scaling-hit-stop/)
-- [ ] 022 | Local High Score Service | Go | Starter | Foundations | Persistent leaderboard with validation, tie-breaking, and a small REST API
+- [x] 022 | Local High Score Service | Go | Starter | Foundations | Persistent leaderboard with validation, tie-breaking, and a small REST API → [folder](projects/022-local-high-score-service/)
 - [ ] 023 | Frogger with Data-Driven Lanes | Python + pygame | Starter | Foundations | Frogger built from data-driven lane spawners and a difficulty curve
 - [ ] 024 | Pac-Man Ghost Targeting | TypeScript + Canvas | Intermediate | Foundations | Pac-Man with the original scatter/chase/frightened ghost targeting rules
 - [ ] 025 | Turn-Based Game Core | Python | Starter | Foundations | Connect Four with a turn manager, win detection, and pluggable human/AI players

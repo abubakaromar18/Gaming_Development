@@ -72,3 +72,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 019 | [Typed Event Bus](projects/019-typed-event-bus/) | TypeScript | Starter |
 | 020 | [Achievement System](projects/020-achievement-system/) | Java | Starter |
 | 021 | [Time Scaling & Hit-Stop](projects/021-time-scaling-hit-stop/) | Lua + LÖVE | Starter |
+| 022 | [Local High Score Service](projects/022-local-high-score-service/) | Go | Starter |
