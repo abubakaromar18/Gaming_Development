@@ -74,3 +74,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 021 | [Time Scaling & Hit-Stop](projects/021-time-scaling-hit-stop/) | Lua + LÖVE | Starter |
 | 022 | [Local High Score Service](projects/022-local-high-score-service/) | Go | Starter |
 | 023 | [Frogger with Data-Driven Lanes](projects/023-frogger-with-data-driven-lanes/) | Python + pygame | Starter |
+| 024 | [Pac-Man Ghost Targeting](projects/024-pac-man-ghost-targeting/) | TypeScript + Canvas | Intermediate |
