@@ -31,7 +31,7 @@ _Game loops, input, state, and core patterns_
 - [x] 022 | Local High Score Service | Go | Starter | Foundations | Persistent leaderboard with validation, tie-breaking, and a small REST API → [folder](projects/022-local-high-score-service/)
 - [x] 023 | Frogger with Data-Driven Lanes | Python + pygame | Starter | Foundations | Frogger built from data-driven lane spawners and a difficulty curve → [folder](projects/023-frogger-with-data-driven-lanes/)
 - [x] 024 | Pac-Man Ghost Targeting | TypeScript + Canvas | Intermediate | Foundations | Pac-Man with the original scatter/chase/frightened ghost targeting rules → [folder](projects/024-pac-man-ghost-targeting/)
-- [ ] 025 | Turn-Based Game Core | Python | Starter | Foundations | Connect Four with a turn manager, win detection, and pluggable human/AI players
+- [x] 025 | Turn-Based Game Core | Python | Starter | Foundations | Connect Four with a turn manager, win detection, and pluggable human/AI players → [folder](projects/025-turn-based-game-core/)
 - [ ] 026 | Bitboard Chess Move Generator | Rust | Intermediate | Foundations | Legal chess move generation with bitboards, verified by perft tests
 - [ ] 027 | Card Game Framework | C# (.NET) | Intermediate | Foundations | Reusable deck/hand/pile model powering Klondike Solitaire with auto-move and undo
 - [ ] 028 | Debug Overlay & Console | C++ + raylib | Intermediate | Foundations | In-game debug HUD, frame-time graph, and command console with registered cvars
