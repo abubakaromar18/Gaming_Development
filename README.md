@@ -76,3 +76,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 023 | [Frogger with Data-Driven Lanes](projects/023-frogger-with-data-driven-lanes/) | Python + pygame | Starter |
 | 024 | [Pac-Man Ghost Targeting](projects/024-pac-man-ghost-targeting/) | TypeScript + Canvas | Intermediate |
 | 025 | [Turn-Based Game Core](projects/025-turn-based-game-core/) | Python | Starter |
+| 026 | [Bitboard Chess Move Generator](projects/026-bitboard-chess-move-generator/) | Rust | Intermediate |
