@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The reusable card model (cards, decks, piles, hands, tables, undoable steps) and two
+    games built on it: Klondike Solitaire and War. Base class library only: no NuGet
+    packages, no console, no clock.
+  -->
+  <PropertyGroup>
+    <RootNamespace>CardGames.Core</RootNamespace>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CardGames.Core.Tests" />
+  </ItemGroup>
+
+</Project>

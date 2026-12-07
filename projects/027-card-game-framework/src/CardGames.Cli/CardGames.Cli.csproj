@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Console front end: an interactive Klondike table, a "watch the bot play" demo, a
+    win-rate benchmark over many seeded deals, and War. All rules live in CardGames.Core;
+    this project only reads input, keeps the clock and draws text.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>CardGames.Cli</RootNamespace>
+    <AssemblyName>cardgames</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../CardGames.Core/CardGames.Core.csproj" />
+  </ItemGroup>
+
+</Project>

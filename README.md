@@ -77,3 +77,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 024 | [Pac-Man Ghost Targeting](projects/024-pac-man-ghost-targeting/) | TypeScript + Canvas | Intermediate |
 | 025 | [Turn-Based Game Core](projects/025-turn-based-game-core/) | Python | Starter |
 | 026 | [Bitboard Chess Move Generator](projects/026-bitboard-chess-move-generator/) | Rust | Intermediate |
+| 027 | [Card Game Framework](projects/027-card-game-framework/) | C# (.NET) | Intermediate |
