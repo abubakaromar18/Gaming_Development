@@ -34,7 +34,7 @@ _Game loops, input, state, and core patterns_
 - [x] 025 | Turn-Based Game Core | Python | Starter | Foundations | Connect Four with a turn manager, win detection, and pluggable human/AI players → [folder](projects/025-turn-based-game-core/)
 - [x] 026 | Bitboard Chess Move Generator | Rust | Intermediate | Foundations | Legal chess move generation with bitboards, verified by perft tests → [folder](projects/026-bitboard-chess-move-generator/)
 - [x] 027 | Card Game Framework | C# (.NET) | Intermediate | Foundations | Reusable deck/hand/pile model powering Klondike Solitaire with auto-move and undo → [folder](projects/027-card-game-framework/)
-- [ ] 028 | Debug Overlay & Console | C++ + raylib | Intermediate | Foundations | In-game debug HUD, frame-time graph, and command console with registered cvars
+- [x] 028 | Debug Overlay & Console | C++ + raylib | Intermediate | Foundations | In-game debug HUD, frame-time graph, and command console with registered cvars → [folder](projects/028-debug-overlay-console/)
 - [ ] 029 | Headless Simulation Harness | Python | Intermediate | Foundations | Test harness that runs thousands of simulated matches headlessly to find balance and logic bugs
 - [ ] 030 | Foundations Capstone: Mini 2D Engine | TypeScript + Canvas | Advanced | Foundations | Small engine combining loop, input, scenes, events, and assets, shipping a demo arcade game
 

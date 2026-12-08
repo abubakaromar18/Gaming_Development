@@ -78,3 +78,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 025 | [Turn-Based Game Core](projects/025-turn-based-game-core/) | Python | Starter |
 | 026 | [Bitboard Chess Move Generator](projects/026-bitboard-chess-move-generator/) | Rust | Intermediate |
 | 027 | [Card Game Framework](projects/027-card-game-framework/) | C# (.NET) | Intermediate |
+| 028 | [Debug Overlay & Console](projects/028-debug-overlay-console/) | C++ + raylib | Intermediate |
