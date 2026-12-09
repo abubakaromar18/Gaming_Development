@@ -1,0 +1,206 @@
+{
+  "rules": {
+    "crit_multiplier_percent": 150,
+    "second_seat_shield": 0
+  },
+  "heroes": [
+    {
+      "name": "Knight",
+      "max_hp": 120,
+      "max_energy": 6,
+      "energy_regen": 2,
+      "crit_percent": 5,
+      "abilities": [
+        {
+          "name": "Strike",
+          "cost": 0,
+          "cooldown": 0,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 9,
+              "spread": 4
+            }
+          ]
+        },
+        {
+          "name": "Shield Wall",
+          "cost": 2,
+          "cooldown": 2,
+          "effects": [
+            {
+              "kind": "shield",
+              "amount": 15
+            }
+          ]
+        },
+        {
+          "name": "Cleave",
+          "cost": 4,
+          "cooldown": 1,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 16,
+              "spread": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Rogue",
+      "max_hp": 85,
+      "max_energy": 6,
+      "energy_regen": 3,
+      "crit_percent": 25,
+      "abilities": [
+        {
+          "name": "Stab",
+          "cost": 0,
+          "cooldown": 0,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 8,
+              "spread": 4
+            }
+          ]
+        },
+        {
+          "name": "Envenom",
+          "cost": 3,
+          "cooldown": 3,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 4,
+              "spread": 2
+            },
+            {
+              "kind": "poison",
+              "amount": 5,
+              "turns": 3
+            }
+          ]
+        },
+        {
+          "name": "Backstab",
+          "cost": 5,
+          "cooldown": 1,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 15,
+              "spread": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mage",
+      "max_hp": 75,
+      "max_energy": 8,
+      "energy_regen": 3,
+      "crit_percent": 10,
+      "abilities": [
+        {
+          "name": "Zap",
+          "cost": 0,
+          "cooldown": 0,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 7,
+              "spread": 3
+            }
+          ]
+        },
+        {
+          "name": "Fireball",
+          "cost": 5,
+          "cooldown": 1,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 20,
+              "spread": 10
+            }
+          ]
+        },
+        {
+          "name": "Frost Nova",
+          "cost": 4,
+          "cooldown": 4,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 6,
+              "spread": 2
+            },
+            {
+              "kind": "stun",
+              "turns": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Cleric",
+      "max_hp": 100,
+      "max_energy": 8,
+      "energy_regen": 3,
+      "crit_percent": 5,
+      "abilities": [
+        {
+          "name": "Smite",
+          "cost": 0,
+          "cooldown": 0,
+          "effects": [
+            {
+              "kind": "damage",
+              "amount": 8,
+              "spread": 3
+            }
+          ]
+        },
+        {
+          "name": "Mend",
+          "cost": 3,
+          "cooldown": 1,
+          "effects": [
+            {
+              "kind": "heal",
+              "amount": 16
+            }
+          ]
+        },
+        {
+          "name": "Drain Life",
+          "cost": 4,
+          "cooldown": 2,
+          "effects": [
+            {
+              "kind": "drain",
+              "amount": 11,
+              "spread": 4
+            }
+          ]
+        },
+        {
+          "name": "Sanctuary",
+          "cost": 6,
+          "cooldown": 5,
+          "effects": [
+            {
+              "kind": "shield",
+              "amount": 25
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
