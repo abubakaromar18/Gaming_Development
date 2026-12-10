@@ -1,0 +1,21 @@
+/** Public surface of the engine. Game code imports from here only. */
+export { AssetManager, defineAsset, MissingAssetError } from "./assets";
+export type { AssetHandle, Loader, LoadProgress, LoadReport } from "./assets";
+export { DrawList } from "./draw";
+export type { DrawCommand, Renderer, Style, TextAlign } from "./draw";
+export { Engine } from "./engine";
+export type { EngineContext, EngineOptions, EngineTime } from "./engine";
+export { EventBus, EventCascadeError } from "./events";
+export type { EventMap, EventSink, Listener } from "./events";
+export { emptyInputFrame, InputMapper } from "./input";
+export type { Bindings, InputFrame } from "./input";
+export { LoadingScene } from "./loadingScene";
+export { FixedTimestepLoop } from "./loop";
+export type { FrameResult, LoopOptions } from "./loop";
+export { clamp, lerpAngle, lerpWrapped, wrap, wrappedDelta, wrappedDistanceSq } from "./math";
+export type { Vec } from "./math";
+export { Pool } from "./pool";
+export { mulberry32, randInt, randRange } from "./rng";
+export type { Rng } from "./rng";
+export { SceneStack } from "./scenes";
+export type { Scene } from "./scenes";

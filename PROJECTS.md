@@ -36,7 +36,7 @@ _Game loops, input, state, and core patterns_
 - [x] 027 | Card Game Framework | C# (.NET) | Intermediate | Foundations | Reusable deck/hand/pile model powering Klondike Solitaire with auto-move and undo → [folder](projects/027-card-game-framework/)
 - [x] 028 | Debug Overlay & Console | C++ + raylib | Intermediate | Foundations | In-game debug HUD, frame-time graph, and command console with registered cvars → [folder](projects/028-debug-overlay-console/)
 - [x] 029 | Headless Simulation Harness | Python | Intermediate | Foundations | Test harness that runs thousands of simulated matches headlessly to find balance and logic bugs → [folder](projects/029-headless-simulation-harness/)
-- [ ] 030 | Foundations Capstone: Mini 2D Engine | TypeScript + Canvas | Advanced | Foundations | Small engine combining loop, input, scenes, events, and assets, shipping a demo arcade game
+- [x] 030 | Foundations Capstone: Mini 2D Engine | TypeScript + Canvas | Advanced | Foundations | Small engine combining loop, input, scenes, events, and assets, shipping a demo arcade game → [folder](projects/030-foundations-capstone-mini-2d-engine/)
 
 ## Track 02 — Graphics & Animation
 
