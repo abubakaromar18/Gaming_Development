@@ -1,0 +1,18 @@
+{
+  "sheet": { "frame_width": 48, "frame_height": 48, "columns": 8, "rows": 5, "margin": 2, "spacing": 2 },
+  "default": "idle",
+  "clips": {
+    "idle":   { "frames": "0-3", "fps": 5, "mode": "ping_pong" },
+    "walk":   { "frames": "8-15", "fps": 12, "mode": "loop",
+                "events": { "1": ["footstep"], "5": ["footstep"] } },
+    "attack": { "frames": "16-23", "fps": 16, "mode": "once", "next": "idle",
+                "holds": { "2": 180, "7": 120 },
+                "events": { "3": ["swoosh"], "4": ["hit"] } },
+    "jump":   { "frames": "24-31", "fps": 10, "mode": "once", "next": "idle",
+                "holds": { "3": 220 },
+                "events": { "1": ["takeoff"], "6": ["land"] } },
+    "hurt":   { "frames": "32-35", "fps": 10, "mode": "once", "next": "idle",
+                "events": { "0": ["flash"] } },
+    "spin":   { "frames": "36-39", "fps": 8, "mode": "loop" }
+  }
+}

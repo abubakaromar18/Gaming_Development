@@ -81,3 +81,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 028 | [Debug Overlay & Console](projects/028-debug-overlay-console/) | C++ + raylib | Intermediate |
 | 029 | [Headless Simulation Harness](projects/029-headless-simulation-harness/) | Python | Intermediate |
 | 030 | [Foundations Capstone: Mini 2D Engine](projects/030-foundations-capstone-mini-2d-engine/) | TypeScript + Canvas | Advanced |
+| 031 | [Sprite Sheet Animator](projects/031-sprite-sheet-animator/) | Python + pygame | Starter |
