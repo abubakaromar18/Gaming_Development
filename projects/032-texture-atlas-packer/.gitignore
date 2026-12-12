@@ -1,0 +1,3 @@
+# Sample output of `go run ./cmd/atlaspack gen` / `pack`
+/sprites/
+/out/

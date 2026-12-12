@@ -43,7 +43,7 @@ _Game loops, input, state, and core patterns_
 _2D rendering, animation, shaders, and game feel_
 
 - [x] 031 | Sprite Sheet Animator | Python + pygame | Starter | Graphics & Animation | Clip-based sprite animation with frame events and loop/ping-pong modes → [folder](projects/031-sprite-sheet-animator/)
-- [ ] 032 | Texture Atlas Packer | Go | Intermediate | Graphics & Animation | CLI that bin-packs sprites into atlases with MaxRects and emits JSON metadata
+- [x] 032 | Texture Atlas Packer | Go | Intermediate | Graphics & Animation | CLI that bin-packs sprites into atlases with MaxRects and emits JSON metadata → [folder](projects/032-texture-atlas-packer/)
 - [ ] 033 | Tweening & Easing Library | TypeScript | Starter | Graphics & Animation | Easing functions and a tween engine with chaining, yoyo, and timelines
 - [ ] 034 | Pooled Particle System | C++ + raylib | Intermediate | Graphics & Animation | Emitter-based particles with pooling, over-lifetime curves, and burst presets
 - [ ] 035 | Parallax Endless Runner | Lua + LÖVE | Starter | Graphics & Animation | Multi-layer parallax runner with seamless looping and speed ramping
