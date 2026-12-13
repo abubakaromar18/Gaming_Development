@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>033 · Tweening &amp; Easing Library</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #0b0d12; color: #cfd6e4; font-family: ui-monospace, monospace; }
+      body { display: grid; place-items: center; }
+      canvas { display: block; max-width: 96vw; max-height: 88vh; height: auto; touch-action: none; }
+      p { text-align: center; opacity: 0.7; font-size: 13px; margin: 10px auto; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas id="playground" width="1000" height="640"></canvas>
+      <p>Click a curve to pick an easing · click the stage to tween the ball · Space pauses the timeline (← → scrub) · T slow-mo · S stagger origin</p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

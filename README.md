@@ -83,3 +83,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 030 | [Foundations Capstone: Mini 2D Engine](projects/030-foundations-capstone-mini-2d-engine/) | TypeScript + Canvas | Advanced |
 | 031 | [Sprite Sheet Animator](projects/031-sprite-sheet-animator/) | Python + pygame | Starter |
 | 032 | [Texture Atlas Packer](projects/032-texture-atlas-packer/) | Go | Intermediate |
+| 033 | [Tweening & Easing Library](projects/033-tweening-easing-library/) | TypeScript | Starter |
