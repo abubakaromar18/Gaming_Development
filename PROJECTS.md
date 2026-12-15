@@ -46,7 +46,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 032 | Texture Atlas Packer | Go | Intermediate | Graphics & Animation | CLI that bin-packs sprites into atlases with MaxRects and emits JSON metadata → [folder](projects/032-texture-atlas-packer/)
 - [x] 033 | Tweening & Easing Library | TypeScript | Starter | Graphics & Animation | Easing functions and a tween engine with chaining, yoyo, and timelines → [folder](projects/033-tweening-easing-library/)
 - [x] 034 | Pooled Particle System | C++ + raylib | Intermediate | Graphics & Animation | Emitter-based particles with pooling, over-lifetime curves, and burst presets → [folder](projects/034-pooled-particle-system/)
-- [ ] 035 | Parallax Endless Runner | Lua + LÖVE | Starter | Graphics & Animation | Multi-layer parallax runner with seamless looping and speed ramping
+- [x] 035 | Parallax Endless Runner | Lua + LÖVE | Starter | Graphics & Animation | Multi-layer parallax runner with seamless looping and speed ramping → [folder](projects/035-parallax-endless-runner/)
 - [ ] 036 | Animation State Machine | C# + MonoGame | Intermediate | Graphics & Animation | Character animator with transitions, conditions, and blend timings
 - [ ] 037 | 2D Skeletal Animation | TypeScript + Canvas | Advanced | Graphics & Animation | Bone hierarchies, forward kinematics, and keyframe interpolation for 2D rigs
 - [ ] 038 | Two-Bone IK | Rust + macroquad | Intermediate | Graphics & Animation | Analytic two-bone inverse kinematics for procedural foot placement
