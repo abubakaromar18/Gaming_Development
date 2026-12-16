@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The animator, the clips, the demo character and a renderer that only knows lines and
+    rectangles. No MonoGame reference, so it builds and tests anywhere the .NET SDK runs.
+  -->
+  <PropertyGroup>
+    <RootNamespace>CharacterAnimator.Core</RootNamespace>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+</Project>

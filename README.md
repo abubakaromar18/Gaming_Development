@@ -86,3 +86,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 033 | [Tweening & Easing Library](projects/033-tweening-easing-library/) | TypeScript | Starter |
 | 034 | [Pooled Particle System](projects/034-pooled-particle-system/) | C++ + raylib | Intermediate |
 | 035 | [Parallax Endless Runner](projects/035-parallax-endless-runner/) | Lua + LÖVE | Starter |
+| 036 | [Animation State Machine](projects/036-animation-state-machine/) | C# + MonoGame | Intermediate |

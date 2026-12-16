@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    MonoGame DesktopGL host: window, device polling, and an ICanvas made of one stretched
+    1×1 texture. There is no content pipeline because the character is drawn from code.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CharacterAnimator.Desktop</RootNamespace>
+    <AssemblyName>CharacterAnimator</AssemblyName>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.2.1105" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../CharacterAnimator.Core/CharacterAnimator.Core.csproj" />
+  </ItemGroup>
+
+</Project>
