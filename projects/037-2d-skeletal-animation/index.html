@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>037 · 2D Skeletal Animation</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #14121f; color: #cfc9dc; font-family: ui-monospace, monospace; }
+      body { display: grid; place-items: center; }
+      canvas { display: block; border: 1px solid #3b3550; max-width: 96vw; height: auto; touch-action: none; }
+      p { text-align: center; opacity: 0.8; font-size: 13px; line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas id="game" width="960" height="540"></canvas>
+      <p>
+        A/D move · Shift run · Space jump, again to flip · E wave · F flinch<br />
+        B bones/mesh · O slow motion · K skin · P pause · drag a bone to pose it · R reset pose
+      </p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

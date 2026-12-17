@@ -87,3 +87,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 034 | [Pooled Particle System](projects/034-pooled-particle-system/) | C++ + raylib | Intermediate |
 | 035 | [Parallax Endless Runner](projects/035-parallax-endless-runner/) | Lua + LÖVE | Starter |
 | 036 | [Animation State Machine](projects/036-animation-state-machine/) | C# + MonoGame | Intermediate |
+| 037 | [2D Skeletal Animation](projects/037-2d-skeletal-animation/) | TypeScript + Canvas | Advanced |

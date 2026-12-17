@@ -48,7 +48,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 034 | Pooled Particle System | C++ + raylib | Intermediate | Graphics & Animation | Emitter-based particles with pooling, over-lifetime curves, and burst presets → [folder](projects/034-pooled-particle-system/)
 - [x] 035 | Parallax Endless Runner | Lua + LÖVE | Starter | Graphics & Animation | Multi-layer parallax runner with seamless looping and speed ramping → [folder](projects/035-parallax-endless-runner/)
 - [x] 036 | Animation State Machine | C# + MonoGame | Intermediate | Graphics & Animation | Character animator with transitions, conditions, and blend timings → [folder](projects/036-animation-state-machine/)
-- [ ] 037 | 2D Skeletal Animation | TypeScript + Canvas | Advanced | Graphics & Animation | Bone hierarchies, forward kinematics, and keyframe interpolation for 2D rigs
+- [x] 037 | 2D Skeletal Animation | TypeScript + Canvas | Advanced | Graphics & Animation | Bone hierarchies, forward kinematics, and keyframe interpolation for 2D rigs → [folder](projects/037-2d-skeletal-animation/)
 - [ ] 038 | Two-Bone IK | Rust + macroquad | Intermediate | Graphics & Animation | Analytic two-bone inverse kinematics for procedural foot placement
 - [ ] 039 | Procedural Creature Animation | TypeScript + Canvas | Intermediate | Graphics & Animation | Chain-constraint lizard and snake animation driven by procedural IK
 - [ ] 040 | Sprite Batch Renderer | C++ + SDL2 | Advanced | Graphics & Animation | Batched quad renderer that minimizes draw calls with texture and layer sorting

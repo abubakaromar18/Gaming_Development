@@ -1,0 +1,75 @@
+{
+  "name": "Snapvine",
+  "bones": [
+    { "name": "root" },
+    { "name": "stem1", "parent": "root", "y": 14, "rotation": 100, "length": 24 },
+    { "name": "stem2", "parent": "stem1", "x": 24, "rotation": -8, "length": 22 },
+    { "name": "stem3", "parent": "stem2", "x": 22, "rotation": -10, "length": 20 },
+    { "name": "stem4", "parent": "stem3", "x": 20, "rotation": -22, "length": 18 },
+    { "name": "head", "parent": "stem4", "x": 18, "rotation": -50, "length": 12 },
+    { "name": "jawUpper", "parent": "head", "x": 6, "rotation": 18, "length": 34 },
+    { "name": "jawLower", "parent": "head", "x": 6, "rotation": -18, "length": 32 },
+    { "name": "leafFront", "parent": "stem1", "x": 6, "rotation": -70, "length": 26 },
+    { "name": "leafBack", "parent": "stem1", "x": 10, "rotation": 62, "length": 24 }
+  ],
+  "clips": {
+    "sway": {
+      "duration": 3.2,
+      "loop": true,
+      "bones": {
+        "stem1": { "rotate": [[0, 0], [0.8, 4], [2.4, -4], [3.2, 0]] },
+        "stem2": { "rotate": [[0, -3], [1.2, 4], [2.6, -5], [3.2, -3]] },
+        "stem3": { "rotate": [[0, -4], [1.5, 5], [2.9, -5], [3.2, -4]] },
+        "stem4": { "rotate": [[0, -5], [1.8, 6], [3.2, -5]] },
+        "head": { "rotate": [[0, 2], [1.6, -5], [3.2, 2]] },
+        "jawUpper": { "rotate": [[0, -6], [1.6, 2], [3.2, -6]] },
+        "jawLower": { "rotate": [[0, 6], [1.6, -2], [3.2, 6]] },
+        "leafFront": { "rotate": [[0, 0], [1.6, 7], [3.2, 0]] },
+        "leafBack": { "rotate": [[0, 0], [1.4, -7], [3.2, 0]] }
+      }
+    },
+    "snap": {
+      "duration": 0.9,
+      "loop": false,
+      "curve": [0.3, 0, 0.3, 1],
+      "bones": {
+        "stem1": { "rotate": [[0, 0], [0.3, 20, [0.7, 0, 0.9, 0.5]], [0.4, -34], [0.52, -30], [0.9, 0]] },
+        "stem2": { "rotate": [[0, 0], [0.3, 22, [0.7, 0, 0.9, 0.5]], [0.4, -20], [0.52, -18], [0.9, 0]] },
+        "stem3": { "rotate": [[0, 0], [0.3, 18, [0.7, 0, 0.9, 0.5]], [0.4, -2], [0.52, -2], [0.9, 0]] },
+        "stem4": { "rotate": [[0, 0], [0.3, -18, [0.7, 0, 0.9, 0.5]], [0.4, 30], [0.52, 28], [0.9, 0]] },
+        "head": {
+          "rotate": [[0, 0], [0.3, -26, [0.7, 0, 0.9, 0.5]], [0.4, 22], [0.52, 20], [0.9, 0]],
+          "scale": [[0, 1, 1], [0.3, 0.92, 1.08], [0.4, 1.14, 0.94], [0.9, 1, 1]]
+        },
+        "jawUpper": { "rotate": [[0, 0], [0.3, 30], [0.38, 34, "linear"], [0.42, -16], [0.52, -14], [0.9, 0]] },
+        "jawLower": { "rotate": [[0, 0], [0.3, -30], [0.38, -34, "linear"], [0.42, 16], [0.52, 14], [0.9, 0]] },
+        "leafFront": { "rotate": [[0, 0], [0.3, -14], [0.4, 22], [0.9, 0]] },
+        "leafBack": { "rotate": [[0, 0], [0.3, 14], [0.4, -22], [0.9, 0]] }
+      },
+      "events": [{ "time": 0.42, "name": "bite", "bone": "head" }]
+    }
+  },
+  "slots": [
+    { "name": "back leaf", "color": "leafDark", "bone": "leafBack", "polygon": [[0, 0], [8, 7], [18, 6], [27, 0], [17, -5], [7, -5]] },
+    { "name": "stem", "color": "stem", "limb": { "chain": ["stem1", "stem2", "stem3", "stem4"], "radii": [6, 5.5, 5, 4.5, 4] } },
+    { "name": "front leaf", "color": "leaf", "bone": "leafFront", "polygon": [[0, 0], [8, 7], [19, 6], [29, 0], [18, -5], [7, -5]] },
+    { "name": "pot", "color": "pot", "bone": "root", "polygon": [[-17, 18], [17, 18], [12, 0], [-12, 0]] },
+    { "name": "pot rim", "color": "potRim", "bone": "root", "polygon": [[-20, 24], [20, 24], [20, 16], [-20, 16]] },
+    { "name": "lower teeth", "color": "teeth", "bone": "jawLower", "polygon": [[6, 1], [10, 8], [14, 1], [18, 8], [22, 1], [26, 7], [30, 0]] },
+    { "name": "lower jaw", "color": "headDark", "bone": "jawLower", "polygon": [[-6, 2], [32, 2], [30, -6], [18, -12], [4, -13], [-7, -8]] },
+    { "name": "upper teeth", "color": "teeth", "bone": "jawUpper", "polygon": [[6, -1], [10, -8], [14, -1], [18, -8], [22, -1], [26, -7], [31, 0]] },
+    { "name": "upper jaw", "color": "head", "bone": "jawUpper", "polygon": [[-7, -2], [35, -2], [32, 8], [20, 15], [4, 16], [-8, 9]] },
+    { "name": "spot", "color": "spot", "bone": "jawUpper", "ellipse": [8, 9, 4, 3] },
+    { "name": "small spot", "color": "spot", "bone": "jawUpper", "ellipse": [20, 8, 2.6, 2] }
+  ],
+  "skins": {
+    "dusk": {
+      "stem": "#4f9463", "leaf": "#5fae70", "leafDark": "#3b7550", "pot": "#a65a3e", "potRim": "#c06c4b",
+      "head": "#9a4fa0", "headDark": "#713a7c", "teeth": "#f4ecd8", "spot": "#e7a3d4"
+    },
+    "moss": {
+      "stem": "#7a8f3a", "leaf": "#93a94a", "leafDark": "#586a28", "pot": "#4d6472", "potRim": "#607b8b",
+      "head": "#d2763a", "headDark": "#a3552a", "teeth": "#fdf6e0", "spot": "#ffd58a"
+    }
+  }
+}
