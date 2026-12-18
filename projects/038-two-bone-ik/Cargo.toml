@@ -1,0 +1,28 @@
+[package]
+name = "two-bone-ik"
+version = "0.1.0"
+edition = "2021"
+description = "Analytic two-bone inverse kinematics with soft reach, driving procedural foot placement for walkers on generated terrain"
+license = "MIT"
+publish = false
+
+[lib]
+name = "two_bone_ik"
+path = "src/lib.rs"
+
+[[bin]]
+name = "two-bone-ik"
+path = "src/app/main.rs"
+required-features = ["gui"]
+
+[features]
+default = ["gui"]
+# The window/rendering layer. Build with `--no-default-features` to compile
+# and test only the pure core, with zero third-party dependencies.
+gui = ["dep:macroquad"]
+
+[dependencies]
+macroquad = { version = "0.4", optional = true }
+
+[profile.release]
+opt-level = 3
