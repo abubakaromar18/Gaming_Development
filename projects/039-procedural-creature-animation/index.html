@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>039 · Procedural Creature Animation</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #2a2116; color: #e8dcc0; font-family: ui-monospace, monospace; }
+      body { display: grid; place-items: center; }
+      canvas { display: block; border: 1px solid #5a4a30; max-width: 96vw; height: auto; touch-action: none; cursor: crosshair; }
+      p { text-align: center; opacity: 0.8; font-size: 13px; line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas id="game" width="960" height="540"></canvas>
+      <p>
+        Hold the mouse button to call the selected creature · Tab select another<br />
+        1 lizard · 2 snake · 3 centipede (spawn at pointer) · D constraints · O slow motion · P pause · R new terrarium
+      </p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

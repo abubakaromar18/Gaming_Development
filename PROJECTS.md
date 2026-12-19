@@ -50,7 +50,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 036 | Animation State Machine | C# + MonoGame | Intermediate | Graphics & Animation | Character animator with transitions, conditions, and blend timings → [folder](projects/036-animation-state-machine/)
 - [x] 037 | 2D Skeletal Animation | TypeScript + Canvas | Advanced | Graphics & Animation | Bone hierarchies, forward kinematics, and keyframe interpolation for 2D rigs → [folder](projects/037-2d-skeletal-animation/)
 - [x] 038 | Two-Bone IK | Rust + macroquad | Intermediate | Graphics & Animation | Analytic two-bone inverse kinematics for procedural foot placement → [folder](projects/038-two-bone-ik/)
-- [ ] 039 | Procedural Creature Animation | TypeScript + Canvas | Intermediate | Graphics & Animation | Chain-constraint lizard and snake animation driven by procedural IK
+- [x] 039 | Procedural Creature Animation | TypeScript + Canvas | Intermediate | Graphics & Animation | Chain-constraint lizard and snake animation driven by procedural IK → [folder](projects/039-procedural-creature-animation/)
 - [ ] 040 | Sprite Batch Renderer | C++ + SDL2 | Advanced | Graphics & Animation | Batched quad renderer that minimizes draw calls with texture and layer sorting
 - [ ] 041 | 2D Lights & Shadows | TypeScript + WebGL2 | Advanced | Graphics & Animation | Point lights with shadow casting via visibility polygons
 - [ ] 042 | Pixel-Perfect Scaling & CRT Shaders | TypeScript + WebGL2 | Intermediate | Graphics & Animation | Integer scaling, CRT, scanline, and palette-swap post effects

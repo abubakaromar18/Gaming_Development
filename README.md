@@ -89,3 +89,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 036 | [Animation State Machine](projects/036-animation-state-machine/) | C# + MonoGame | Intermediate |
 | 037 | [2D Skeletal Animation](projects/037-2d-skeletal-animation/) | TypeScript + Canvas | Advanced |
 | 038 | [Two-Bone IK](projects/038-two-bone-ik/) | Rust + macroquad | Intermediate |
+| 039 | [Procedural Creature Animation](projects/039-procedural-creature-animation/) | TypeScript + Canvas | Intermediate |
