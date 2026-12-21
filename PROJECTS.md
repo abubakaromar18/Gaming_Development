@@ -52,7 +52,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 038 | Two-Bone IK | Rust + macroquad | Intermediate | Graphics & Animation | Analytic two-bone inverse kinematics for procedural foot placement → [folder](projects/038-two-bone-ik/)
 - [x] 039 | Procedural Creature Animation | TypeScript + Canvas | Intermediate | Graphics & Animation | Chain-constraint lizard and snake animation driven by procedural IK → [folder](projects/039-procedural-creature-animation/)
 - [x] 040 | Sprite Batch Renderer | C++ + SDL2 | Advanced | Graphics & Animation | Batched quad renderer that minimizes draw calls with texture and layer sorting → [folder](projects/040-sprite-batch-renderer/)
-- [ ] 041 | 2D Lights & Shadows | TypeScript + WebGL2 | Advanced | Graphics & Animation | Point lights with shadow casting via visibility polygons
+- [x] 041 | 2D Lights & Shadows | TypeScript + WebGL2 | Advanced | Graphics & Animation | Point lights with shadow casting via visibility polygons → [folder](projects/041-2d-lights-shadows/)
 - [ ] 042 | Pixel-Perfect Scaling & CRT Shaders | TypeScript + WebGL2 | Intermediate | Graphics & Animation | Integer scaling, CRT, scanline, and palette-swap post effects
 - [ ] 043 | Screen Transitions & Post FX | Go + Ebitengine | Starter | Graphics & Animation | Shader-based wipes, dissolves, and chromatic aberration
 - [ ] 044 | Bitmap Font Renderer | C++ + SDL2 | Intermediate | Graphics & Animation | BMFont loader with kerning, word wrap, and inline rich-text tags

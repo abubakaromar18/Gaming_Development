@@ -91,3 +91,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 038 | [Two-Bone IK](projects/038-two-bone-ik/) | Rust + macroquad | Intermediate |
 | 039 | [Procedural Creature Animation](projects/039-procedural-creature-animation/) | TypeScript + Canvas | Intermediate |
 | 040 | [Sprite Batch Renderer](projects/040-sprite-batch-renderer/) | C++ + SDL2 | Advanced |
+| 041 | [2D Lights & Shadows](projects/041-2d-lights-shadows/) | TypeScript + WebGL2 | Advanced |

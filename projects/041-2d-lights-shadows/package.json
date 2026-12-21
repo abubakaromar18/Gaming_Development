@@ -1,0 +1,19 @@
+{
+  "name": "2d-lights-shadows",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2D point and spot lights with hard and soft shadows from visibility polygons, rendered with WebGL2, in a small stealth game",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "bench": "vitest bench --run"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "vite": "^5.4.0",
+    "vitest": "^2.1.0"
+  }
+}
