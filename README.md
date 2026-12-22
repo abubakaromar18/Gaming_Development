@@ -92,3 +92,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 039 | [Procedural Creature Animation](projects/039-procedural-creature-animation/) | TypeScript + Canvas | Intermediate |
 | 040 | [Sprite Batch Renderer](projects/040-sprite-batch-renderer/) | C++ + SDL2 | Advanced |
 | 041 | [2D Lights & Shadows](projects/041-2d-lights-shadows/) | TypeScript + WebGL2 | Advanced |
+| 042 | [Pixel-Perfect Scaling & CRT Shaders](projects/042-pixel-perfect-scaling-crt-shaders/) | TypeScript + WebGL2 | Intermediate |

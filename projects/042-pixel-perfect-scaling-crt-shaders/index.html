@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>042 · Pixel-Perfect Scaling &amp; CRT Shaders</title>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #000; color: #d8d4c8; font-family: ui-monospace, monospace; }
+      #screen { position: fixed; inset: 0; width: 100vw; height: 100vh; display: block; }
+      #hud {
+        position: fixed; left: 8px; top: 8px; margin: 0; padding: 8px 10px; max-width: calc(100vw - 36px);
+        font-size: 12px; line-height: 1.45; white-space: pre-wrap; pointer-events: none;
+        background: rgba(0, 0, 0, 0.62); border: 1px solid #333; border-radius: 4px;
+      }
+      .error { position: fixed; right: 8px; bottom: 8px; margin: 0; padding: 8px; color: #ff8a7a; background: #1a0b0b; white-space: pre-wrap; z-index: 2; }
+    </style>
+  </head>
+  <body>
+    <canvas id="screen"></canvas>
+    <pre id="hud"></pre>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
