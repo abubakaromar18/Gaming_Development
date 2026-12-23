@@ -1,0 +1,21 @@
+//kage:unit pixels
+
+// Iris: a circle opening from Center. Mirrors transition.Mask.At (Iris).
+// Images: 0 = old scene, 1 = new scene.
+package main
+
+var Front float
+var Softness float
+
+// Center is the iris focus in uv; Aspect (width/height) keeps it round;
+// MaxRadius is the distance to the farthest corner, so key reaches 1 there.
+var Center vec2
+var Aspect float
+var MaxRadius float
+
+func Fragment(dstPos vec4, srcPos vec2, color vec4) vec4 {
+	uv := (srcPos - imageSrc0Origin()) / imageSrc0Size()
+	key := length((uv-Center)*vec2(Aspect, 1)) / MaxRadius
+	w := 1 - smoothstep(Front-Softness, Front, key)
+	return mix(imageSrc0At(srcPos), imageSrc1At(srcPos), w)
+}

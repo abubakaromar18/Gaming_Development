@@ -93,3 +93,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 040 | [Sprite Batch Renderer](projects/040-sprite-batch-renderer/) | C++ + SDL2 | Advanced |
 | 041 | [2D Lights & Shadows](projects/041-2d-lights-shadows/) | TypeScript + WebGL2 | Advanced |
 | 042 | [Pixel-Perfect Scaling & CRT Shaders](projects/042-pixel-perfect-scaling-crt-shaders/) | TypeScript + WebGL2 | Intermediate |
+| 043 | [Screen Transitions & Post FX](projects/043-screen-transitions-post-fx/) | Go + Ebitengine | Starter |

@@ -1,0 +1,22 @@
+//kage:unit pixels
+
+// Noise dissolve with a burning edge. Mirrors transition.Mask.At (Dissolve).
+// Images: 0 = old scene, 1 = new scene, 2 = greyscale noise (reveal order).
+package main
+
+var Front float
+var Softness float
+
+// EdgeWidth is how far ahead of the front the glow reaches; EdgeColor is
+// straight-alpha RGBA, its alpha scaling the glow.
+var EdgeWidth float
+var EdgeColor vec4
+
+func Fragment(dstPos vec4, srcPos vec2, color vec4) vec4 {
+	key := imageSrc2At(srcPos).r
+	behind := smoothstep(Front-Softness, Front, key)
+	glow := behind * (1 - smoothstep(Front, Front+EdgeWidth, key))
+	c := mix(imageSrc0At(srcPos), imageSrc1At(srcPos), 1-behind)
+	c += vec4(glow*EdgeColor.rgb*EdgeColor.a, 0)
+	return clamp(c, vec4(0), vec4(1))
+}

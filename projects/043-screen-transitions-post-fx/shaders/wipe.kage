@@ -1,0 +1,21 @@
+//kage:unit pixels
+
+// Directional wipe with a soft edge. Mirrors transition.Mask.At (Wipe).
+// Images: 0 = old scene, 1 = new scene.
+package main
+
+// Front is the reveal edge in key space; Softness is the blend band width.
+var Front float
+var Softness float
+
+// Direction is the unit vector the wipe travels along (screen y down).
+var Direction vec2
+
+func Fragment(dstPos vec4, srcPos vec2, color vec4) vec4 {
+	uv := (srcPos - imageSrc0Origin()) / imageSrc0Size()
+	// Rescale the projection so the screen corners span exactly 0..1.
+	extent := abs(Direction.x) + abs(Direction.y)
+	key := dot(uv-0.5, Direction)/extent + 0.5
+	w := 1 - smoothstep(Front-Softness, Front, key)
+	return mix(imageSrc0At(srcPos), imageSrc1At(srcPos), w)
+}

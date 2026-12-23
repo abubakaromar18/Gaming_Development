@@ -1,0 +1,22 @@
+//kage:unit pixels
+
+// Chromatic aberration: red sampled outward from the centre, blue inward,
+// green in place. Mirrors postfx.Offset and raster.Aberrate.
+// Images: 0 = the composed frame.
+package main
+
+// Strength is the red/blue displacement at the screen corners, in pixels.
+var Strength float
+
+func Fragment(dstPos vec4, srcPos vec2, color vec4) vec4 {
+	origin := imageSrc0Origin()
+	size := imageSrc0Size()
+	off := (srcPos - origin - size/2) / (length(size) / 2) * Strength
+	// Clamp to the image so edge pixels smear instead of fetching transparency.
+	lo := origin + 0.5
+	hi := origin + size - 0.5
+	r := imageSrc0At(clamp(srcPos+off, lo, hi)).r
+	g := imageSrc0At(srcPos)
+	b := imageSrc0At(clamp(srcPos-off, lo, hi)).b
+	return vec4(r, g.g, b, g.a)
+}
