@@ -55,7 +55,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 041 | 2D Lights & Shadows | TypeScript + WebGL2 | Advanced | Graphics & Animation | Point lights with shadow casting via visibility polygons → [folder](projects/041-2d-lights-shadows/)
 - [x] 042 | Pixel-Perfect Scaling & CRT Shaders | TypeScript + WebGL2 | Intermediate | Graphics & Animation | Integer scaling, CRT, scanline, and palette-swap post effects → [folder](projects/042-pixel-perfect-scaling-crt-shaders/)
 - [x] 043 | Screen Transitions & Post FX | Go + Ebitengine | Starter | Graphics & Animation | Shader-based wipes, dissolves, and chromatic aberration → [folder](projects/043-screen-transitions-post-fx/)
-- [ ] 044 | Bitmap Font Renderer | C++ + SDL2 | Intermediate | Graphics & Animation | BMFont loader with kerning, word wrap, and inline rich-text tags
+- [x] 044 | Bitmap Font Renderer | C++ + SDL2 | Intermediate | Graphics & Animation | BMFont loader with kerning, word wrap, and inline rich-text tags → [folder](projects/044-bitmap-font-renderer/)
 - [ ] 045 | Trails & Ribbons | TypeScript + Canvas | Starter | Graphics & Animation | Motion trails for projectiles and sword swings built from triangle strips
 - [ ] 046 | Game Feel Toolkit | Lua + LÖVE | Starter | Graphics & Animation | Screen shake, squash and stretch, hit flash, and knockback presets
 - [ ] 047 | Isometric Renderer | Python + pygame | Intermediate | Graphics & Animation | Isometric tile map with depth sorting and mouse picking
