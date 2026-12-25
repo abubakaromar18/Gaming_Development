@@ -95,3 +95,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 042 | [Pixel-Perfect Scaling & CRT Shaders](projects/042-pixel-perfect-scaling-crt-shaders/) | TypeScript + WebGL2 | Intermediate |
 | 043 | [Screen Transitions & Post FX](projects/043-screen-transitions-post-fx/) | Go + Ebitengine | Starter |
 | 044 | [Bitmap Font Renderer](projects/044-bitmap-font-renderer/) | C++ + SDL2 | Intermediate |
+| 045 | [Trails & Ribbons](projects/045-trails-ribbons/) | TypeScript + Canvas | Starter |

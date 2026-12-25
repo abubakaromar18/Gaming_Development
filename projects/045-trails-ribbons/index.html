@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>045 · Trails &amp; Ribbons</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #070912; color: #cfd6f0; font-family: ui-monospace, monospace; }
+      body { display: grid; place-items: center; }
+      canvas { display: block; border: 1px solid #2a3050; max-width: 96vw; height: auto; touch-action: none; cursor: crosshair; }
+      p { text-align: center; opacity: 0.8; font-size: 13px; line-height: 1.6; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas id="game" width="960" height="540"></canvas>
+      <p>
+        Move the mouse to draw a trail · Click to fire a burst · Space to swing the sword<br />
+        1 comet · 2 laser · 3 streamer · S smoothing · W wireframe · O slow motion · P pause
+      </p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
