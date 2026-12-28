@@ -59,7 +59,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 045 | Trails & Ribbons | TypeScript + Canvas | Starter | Graphics & Animation | Motion trails for projectiles and sword swings built from triangle strips → [folder](projects/045-trails-ribbons/)
 - [x] 046 | Game Feel Toolkit | Lua + LÖVE | Starter | Graphics & Animation | Screen shake, squash and stretch, hit flash, and knockback presets → [folder](projects/046-game-feel-toolkit/)
 - [x] 047 | Isometric Renderer | Python + pygame | Intermediate | Graphics & Animation | Isometric tile map with depth sorting and mouse picking → [folder](projects/047-isometric-renderer/)
-- [ ] 048 | Hex Grid Library | TypeScript | Intermediate | Graphics & Animation | Axial/cube hex coordinates, distance, line drawing, rings, and rendering
+- [x] 048 | Hex Grid Library | TypeScript | Intermediate | Graphics & Animation | Axial/cube hex coordinates, distance, line drawing, rings, and rendering → [folder](projects/048-hex-grid-library/)
 - [ ] 049 | Day/Night Cycle | C# + MonoGame | Starter | Graphics & Animation | Time-of-day color grading and ambient light transitions
 - [ ] 050 | Spring-Based 2D Water | Rust + macroquad | Intermediate | Graphics & Animation | Spring-mesh water surface with splashes and buoyant objects
 - [ ] 051 | Destructible Pixel Terrain | C++ + raylib | Advanced | Graphics & Animation | Worms-style terrain with bitmask destruction, collision, and explosions
