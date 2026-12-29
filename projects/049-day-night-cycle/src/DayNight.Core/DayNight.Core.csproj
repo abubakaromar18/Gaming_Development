@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Clock, keyframed lighting, sun path, lamps, procedural landscape and a renderer that only
+    knows rectangles, discs and glows. No MonoGame reference, so it builds and tests anywhere
+    the .NET SDK runs.
+  -->
+  <PropertyGroup>
+    <RootNamespace>DayNight.Core</RootNamespace>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+</Project>

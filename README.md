@@ -99,3 +99,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 046 | [Game Feel Toolkit](projects/046-game-feel-toolkit/) | Lua + LÖVE | Starter |
 | 047 | [Isometric Renderer](projects/047-isometric-renderer/) | Python + pygame | Intermediate |
 | 048 | [Hex Grid Library](projects/048-hex-grid-library/) | TypeScript | Intermediate |
+| 049 | [Day/Night Cycle](projects/049-day-night-cycle/) | C# + MonoGame | Starter |

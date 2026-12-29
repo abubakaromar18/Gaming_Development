@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Headless contact sheet: renders the same scene at several times of day into a PNG with a
+    small software canvas. Needs no GPU and no NuGet packages.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>DayNight.Preview</RootNamespace>
+    <AssemblyName>DayNightPreview</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../DayNight.Core/DayNight.Core.csproj" />
+  </ItemGroup>
+
+</Project>

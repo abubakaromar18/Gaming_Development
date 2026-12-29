@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    MonoGame DesktopGL host: window, keyboard, and an ICanvas built from three textures
+    generated at startup (pixel, disc, radial glow). No content pipeline: nothing is loaded
+    from disk.
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>DayNight.Desktop</RootNamespace>
+    <AssemblyName>DayNightCycle</AssemblyName>
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MonoGame.Framework.DesktopGL" Version="3.8.2.1105" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../DayNight.Core/DayNight.Core.csproj" />
+  </ItemGroup>
+
+</Project>

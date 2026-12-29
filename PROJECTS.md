@@ -60,7 +60,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 046 | Game Feel Toolkit | Lua + LÖVE | Starter | Graphics & Animation | Screen shake, squash and stretch, hit flash, and knockback presets → [folder](projects/046-game-feel-toolkit/)
 - [x] 047 | Isometric Renderer | Python + pygame | Intermediate | Graphics & Animation | Isometric tile map with depth sorting and mouse picking → [folder](projects/047-isometric-renderer/)
 - [x] 048 | Hex Grid Library | TypeScript | Intermediate | Graphics & Animation | Axial/cube hex coordinates, distance, line drawing, rings, and rendering → [folder](projects/048-hex-grid-library/)
-- [ ] 049 | Day/Night Cycle | C# + MonoGame | Starter | Graphics & Animation | Time-of-day color grading and ambient light transitions
+- [x] 049 | Day/Night Cycle | C# + MonoGame | Starter | Graphics & Animation | Time-of-day color grading and ambient light transitions → [folder](projects/049-day-night-cycle/)
 - [ ] 050 | Spring-Based 2D Water | Rust + macroquad | Intermediate | Graphics & Animation | Spring-mesh water surface with splashes and buoyant objects
 - [ ] 051 | Destructible Pixel Terrain | C++ + raylib | Advanced | Graphics & Animation | Worms-style terrain with bitmask destruction, collision, and explosions
 - [ ] 052 | Metaball Rendering | TypeScript + WebGL2 | Intermediate | Graphics & Animation | Fluid-like blobs rendered from a metaball field shader
