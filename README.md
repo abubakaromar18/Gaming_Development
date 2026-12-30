@@ -100,3 +100,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 047 | [Isometric Renderer](projects/047-isometric-renderer/) | Python + pygame | Intermediate |
 | 048 | [Hex Grid Library](projects/048-hex-grid-library/) | TypeScript | Intermediate |
 | 049 | [Day/Night Cycle](projects/049-day-night-cycle/) | C# + MonoGame | Starter |
+| 050 | [Spring-Based 2D Water](projects/050-spring-based-2d-water/) | Rust + macroquad | Intermediate |

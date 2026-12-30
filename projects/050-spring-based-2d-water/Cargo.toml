@@ -1,0 +1,28 @@
+[package]
+name = "spring-water"
+version = "0.1.0"
+edition = "2021"
+description = "Spring-mesh 2D water surface with spray, buoyant rigid bodies and two-way coupling"
+license = "MIT"
+publish = false
+
+[lib]
+name = "spring_water"
+path = "src/lib.rs"
+
+[[bin]]
+name = "spring-water"
+path = "src/app/main.rs"
+required-features = ["gui"]
+
+[features]
+default = ["gui"]
+# The window/rendering layer. Build with `--no-default-features` to compile
+# and test only the pure core, with zero third-party dependencies.
+gui = ["dep:macroquad"]
+
+[dependencies]
+macroquad = { version = "0.4", optional = true }
+
+[profile.release]
+opt-level = 3
