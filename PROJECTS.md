@@ -62,7 +62,7 @@ _2D rendering, animation, shaders, and game feel_
 - [x] 048 | Hex Grid Library | TypeScript | Intermediate | Graphics & Animation | Axial/cube hex coordinates, distance, line drawing, rings, and rendering → [folder](projects/048-hex-grid-library/)
 - [x] 049 | Day/Night Cycle | C# + MonoGame | Starter | Graphics & Animation | Time-of-day color grading and ambient light transitions → [folder](projects/049-day-night-cycle/)
 - [x] 050 | Spring-Based 2D Water | Rust + macroquad | Intermediate | Graphics & Animation | Spring-mesh water surface with splashes and buoyant objects → [folder](projects/050-spring-based-2d-water/)
-- [ ] 051 | Destructible Pixel Terrain | C++ + raylib | Advanced | Graphics & Animation | Worms-style terrain with bitmask destruction, collision, and explosions
+- [x] 051 | Destructible Pixel Terrain | C++ + raylib | Advanced | Graphics & Animation | Worms-style terrain with bitmask destruction, collision, and explosions → [folder](projects/051-destructible-pixel-terrain/)
 - [ ] 052 | Metaball Rendering | TypeScript + WebGL2 | Intermediate | Graphics & Animation | Fluid-like blobs rendered from a metaball field shader
 - [ ] 053 | Sprite Shader Pack | TypeScript + WebGL2 | Starter | Graphics & Animation | Outline, dissolve, damage flash, and hue-shift sprite shaders
 - [ ] 054 | Cutscene Timeline | TypeScript | Intermediate | Graphics & Animation | Data-driven cutscene sequencer with camera, dialogue, and animation tracks
