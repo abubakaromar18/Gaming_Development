@@ -102,3 +102,4 @@ See [CONVENTIONS.md](CONVENTIONS.md) for the full standard.
 | 049 | [Day/Night Cycle](projects/049-day-night-cycle/) | C# + MonoGame | Starter |
 | 050 | [Spring-Based 2D Water](projects/050-spring-based-2d-water/) | Rust + macroquad | Intermediate |
 | 051 | [Destructible Pixel Terrain](projects/051-destructible-pixel-terrain/) | C++ + raylib | Advanced |
+| 052 | [Metaball Rendering](projects/052-metaball-rendering/) | TypeScript + WebGL2 | Intermediate |
